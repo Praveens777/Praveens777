@@ -6,6 +6,8 @@
 
 I build practical projects while learning computer vision, multi-agent systems, and AI engineering.
 
+<img src="./assets/typing-animation.gif" alt="Typing animation: building practical AI projects, exploring computer vision, and learning multi-agent systems" width="640" />
+
 [![GitHub](https://img.shields.io/badge/GitHub-Praveens777-181717?style=flat&logo=github&logoColor=white)](https://github.com/Praveens777)
 [![Repositories](https://img.shields.io/badge/Projects-Explore%20my%20repos-2563eb?style=flat&logo=github&logoColor=white)](https://github.com/Praveens777?tab=repositories)
 [![Email](https://img.shields.io/badge/Contact-Email-7c3aed?style=flat&logo=gmail&logoColor=white)](mailto:praveen06.offical@gmail.com)
