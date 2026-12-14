@@ -35,7 +35,6 @@ A pet discovery, identification, and rescue platform. It brings together a React
 
 <!-- PROJECTS:START -->
 - **[PETNOVA](https://github.com/Praveens777/PETNOVA)** — No description yet. · `JavaScript`
-- **[smart_supply_chain](https://github.com/Praveens777/smart_supply_chain)** — No description yet.
 - **[openenv-project-main](https://github.com/Praveens777/openenv-project-main)** — openenv-project · `Python`
 <!-- PROJECTS:END -->
 
